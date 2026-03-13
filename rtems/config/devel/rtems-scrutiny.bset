@@ -1,0 +1,15 @@
+#
+# Build set for rtems-scrutiny
+#
+
+%define release 1
+
+#
+# The RTEMS Package defines
+#
+%include rtems-package.binc
+
+#
+# Build rtems-scrutiny
+#
+devel/rtems-scrutiny.cfg
